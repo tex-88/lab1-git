@@ -9,6 +9,11 @@ double hexagonArea(double a) {
     return (3.0 * sqrt(3.0) / 2.0) * a * a;
 }
 
+// Периметр правильного шестиугольника со стороной a
+double hexagonPerimeter(double a) {
+    return 6.0 * a;
+}
+
 // ===== Главная функция: меню =====
 int main() {
     int choice;
@@ -17,6 +22,7 @@ int main() {
     do {
         cout << "\n=== Вариант 11: расчёты для правильного шестиугольника ===\n";
         cout << "1. Площадь\n";
+        cout << "2. Периметр\n";
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
         cin >> choice;
@@ -26,6 +32,11 @@ int main() {
                 cout << "Введите сторону a: ";
                 cin >> a;
                 cout << "Площадь = " << hexagonArea(a) << "\n";
+                break;
+            case 2:
+                cout << "Введите сторону a: ";
+                cin >> a;
+                cout << "Периметр = " << hexagonPerimeter(a) << "\n";
                 break;
             case 0:
                 cout << "Работа завершена.\n";
