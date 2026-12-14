@@ -1,5 +1,6 @@
 // Лабораторная работа № 1. Вариант 11.
 #include <iostream>
+#include <iomanip>
 #include <cmath>
 using namespace std;
 
@@ -18,6 +19,7 @@ double hexagonPerimeter(double a) {
 int main() {
     int choice;
     double a;
+    cout << fixed << setprecision(4);
 
     do {
         cout << "\n=== Вариант 11: расчёты для правильного шестиугольника ===\n";
@@ -31,12 +33,12 @@ int main() {
             case 1:
                 cout << "Введите сторону a: ";
                 cin >> a;
-                cout << "Площадь = " << hexagonArea(a) << "\n";
+                cout << "Площадь = " << hexagonArea(a) << " кв. ед.\n";
                 break;
             case 2:
                 cout << "Введите сторону a: ";
                 cin >> a;
-                cout << "Периметр = " << hexagonPerimeter(a) << "\n";
+                cout << "Периметр = " << hexagonPerimeter(a) << " ед.\n";
                 break;
             case 0:
                 cout << "Работа завершена.\n";
