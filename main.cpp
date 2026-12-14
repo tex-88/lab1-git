@@ -1,0 +1,39 @@
+// Лабораторная работа № 1. Вариант 11.
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+// Площадь правильного шестиугольника со стороной a
+double hexagonArea(double a) {
+    return (3.0 * sqrt(3.0) / 2.0) * a * a;
+}
+
+// ===== Главная функция: меню =====
+int main() {
+    int choice;
+    double a;
+
+    do {
+        cout << "\n=== Вариант 11: расчёты для правильного шестиугольника ===\n";
+        cout << "1. Площадь\n";
+        cout << "0. Выход\n";
+        cout << "Выберите пункт: ";
+        cin >> choice;
+
+        switch (choice) {
+            case 1:
+                cout << "Введите сторону a: ";
+                cin >> a;
+                cout << "Площадь = " << hexagonArea(a) << "\n";
+                break;
+            case 0:
+                cout << "Работа завершена.\n";
+                break;
+            default:
+                cout << "Такого пункта нет.\n";
+        }
+    } while (choice != 0);
+
+    return 0;
+}
