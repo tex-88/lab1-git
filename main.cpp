@@ -17,6 +17,10 @@ double hexagonArea(double a) {
 
 // Периметр правильного шестиугольника со стороной a
 double hexagonPerimeter(double a) {
+     if (a <= 0) {
+        cout << "Ошибка: сторона должна быть положительным числом.\n";
+        return 0.0;
+    }
     return 6.0 * a;
 }
 
